@@ -30,7 +30,7 @@ The files under `site/media/` are the supplied originals. Keep their filenames s
 The repository includes `.github/workflows/deploy-pages.yml`. It publishes only `site/` when changes are pushed to `main`; no package installation or build step is needed.
 
 1. Create a GitHub repository and push this project to its `main` branch.
-2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Alternatively, add a `PAGES_TOKEN` Actions secret containing a personal access token with repository administration and Pages write permissions; the workflow can then enable Pages automatically if needed.
 3. Push a change to `main` (or run **Deploy scrapbook to GitHub Pages** from the **Actions** tab). Open the URL shown in the completed workflow.
 
 The originals total about 327 MB, with each file below 50 MiB. That fits GitHub Pages’ 1 GB published-site limit and stays below GitHub’s 50 MiB push warning threshold. Cloudflare Pages has a 25 MiB per-file limit, and Netlify says files over 10 MB are not well-supported by its CDN, so this project is prepared for GitHub Pages.

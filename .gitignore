@@ -1,0 +1,24 @@
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Local development output
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+
+# Hosting CLIs
+.netlify/
+.vercel/
+.wrangler/
+
+# Private context screenshots; keep these local and out of public repositories
+/reference/screenshots/

@@ -35,14 +35,14 @@
         music.pause();
         return;
       }
-      for (const clip of $('video')) {
+      for (const clip of $$('video')) {
         if (!clip.paused) clip.pause();
       }
       playMusic();
     });
 
     // Capture non-bubbling media events, including clips created by the gallery.
-    const clipPlaying = () => $('video').some(clip => !clip.paused && !clip.ended && !clip.error);
+    const clipPlaying = () => $$('video').some(clip => !clip.paused && !clip.ended && !clip.error);
     const resumeIfQuiet = () => {
       if (!resumeAfterVideo || clipPlaying()) return;
       resumeAfterVideo = false;

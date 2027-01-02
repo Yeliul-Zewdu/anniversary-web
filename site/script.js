@@ -9,6 +9,60 @@
   /* ----------------------------------------------------------------------
      Header, scroll progress & mobile navigation
      ---------------------------------------------------------------------- */
+  // The intro starts playback in its click handler so the first tap works on mobile.
+  const music = $('#soundtrack');
+  const musicButton = $('#music-toggle');
+  if (music && musicButton) {
+    let resumeAfterVideo = false;
+    const syncButton = () => {
+      const active = !music.paused && !music.error;
+      const label = (active ? 'Pause' : 'Play') + ' Thinking Out Loud by Ed Sheeran';
+      musicButton.dataset.playing = String(active);
+      musicButton.setAttribute('aria-label', label);
+      musicButton.title = label;
+    };
+    const playMusic = () => {
+      if (music.error) music.load();
+      music.play().catch(syncButton);
+    };
+    for (const event of ['play', 'pause', 'error', 'ended']) {
+      music.addEventListener(event, syncButton);
+    }
+    syncButton();
+    musicButton.addEventListener('click', () => {
+      resumeAfterVideo = false;
+      if (!music.paused) {
+        music.pause();
+        return;
+      }
+      for (const clip of $('video')) {
+        if (!clip.paused) clip.pause();
+      }
+      playMusic();
+    });
+
+    // Capture non-bubbling media events, including clips created by the gallery.
+    const clipPlaying = () => $('video').some(clip => !clip.paused && !clip.ended && !clip.error);
+    const resumeIfQuiet = () => {
+      if (!resumeAfterVideo || clipPlaying()) return;
+      resumeAfterVideo = false;
+      playMusic();
+    };
+    document.addEventListener('play', event => {
+      if (event.target.tagName !== 'VIDEO' || event.target.paused || music.paused) return;
+      resumeAfterVideo = true;
+      music.pause();
+    }, true);
+    for (const event of ['pause', 'ended', 'error']) {
+      document.addEventListener(event, e => {
+        if (e.target.tagName === 'VIDEO') resumeIfQuiet();
+      }, true);
+    }
+    // A clip removed during a swipe may never dispatch pause to the document.
+    const viewer = $('.lightbox-content');
+    if (viewer) new MutationObserver(resumeIfQuiet).observe(viewer, { childList: true });
+  }
+
   const topbar = $('#topbar');
   const progressBar = $('.scroll-progress span');
 
@@ -329,6 +383,7 @@
     const item = lightboxItems[lightboxIndex];
     if (!item) return;
     const caption = captionFor(item);
+    lightboxBox.querySelector('video')?.pause();
     lightboxBox.replaceChildren();
     lightboxBox.setAttribute('aria-busy', 'true');
 

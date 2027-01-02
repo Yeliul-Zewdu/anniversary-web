@@ -54,9 +54,22 @@
     @media (prefers-reduced-motion: reduce) {
       #greeting::before, #greeting i { animation: none; opacity: .6; }
     }
+    .js .topbar-side { display: flex; }
+    @media (max-width: 980px) {
+      .topbar-side { position: absolute; right: 14px; }
+    }
+    #music-toggle {
+      width: 42px; height: 42px; border: 1px solid var(--line);
+      display: grid; place-items: center; flex-shrink: 0; border-radius: 50%;
+      color: var(--gold-light); background: rgba(227,194,142,.06);
+    }
+    #music-toggle:hover { background: rgba(227,194,142,.16); }
+    #music-toggle[data-playing="true"] .music-play,
+    #music-toggle:not([data-playing="true"]) .music-pause { display: none; }
   </style>
 </head>
 <body>
+  <audio id="soundtrack" src="assets/media-web/thinking-out-loud.mp3" loop preload="none"></audio>
   <dialog id="greeting" aria-label="Welcome">
     <button type="button" aria-label="Hello my beautiful stranger. Continue to the scrapbook.">
       <img src="assets/media-web/beautiful-stranger.webp" width="560" height="864" alt="" fetchpriority="high">
@@ -79,16 +92,21 @@
         star.style.animationDelay = -Math.random() * 8 + 's';
         greeting.insertBefore(star, button);
       }
-      function dismiss() {
+      function dismiss(event) {
         if (greeting.classList.contains('leaving')) return;
         greeting.classList.add('leaving');
+        if (event.type === 'click') {
+          document.getElementById('soundtrack').play().catch(() => {
+            // If autoplay is restricted, the play button remains available.
+          });
+        }
         setTimeout(() => {
           greeting.close();
           greeting.remove();
         }, reduced ? 0 : 650);
       }
       button.addEventListener('click', dismiss);
-      greeting.addEventListener('cancel', event => { event.preventDefault(); dismiss(); });
+      greeting.addEventListener('cancel', event => { event.preventDefault(); dismiss(event); });
       greeting.showModal();
     })();
   </script>
@@ -124,6 +142,12 @@
     </nav>
     <div class="topbar-side">
       <span class="year-chip"><i aria-hidden="true"></i>One year, still my favourite</span>
+      <button id="music-toggle" type="button" aria-label="Play Thinking Out Loud by Ed Sheeran" aria-controls="soundtrack">
+        <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+          <path class="music-play" d="M7 4.5v15L20 12Z"/>
+          <path class="music-pause" d="M6 5h4v14H6zM14 5h4v14h-4z"/>
+        </svg>
+      </button>
     </div>
   </header>
 
@@ -781,6 +805,6 @@
   </dialog>
 
   <script src="media-data.js"></script>
-  <script src="script.js"></script>
+  <script src="script.js?v=music-1"></script>
 </body>
 </html>

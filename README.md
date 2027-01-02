@@ -39,5 +39,5 @@ The originals total about 327 MB, with each file below 50 MiB. That fits GitHub 
 
 GitHub Pages serves the site publicly. Every photo and video in `site/media/` is reachable by its URL even when the gallery is closed or filtered. Only publish if you are comfortable sharing the included personal media with anyone who has the site link. A private GitHub repository does not make the published Pages site private.
 
-The site currently has no background music file. Add your music to `site/media/` and wire its player into `site/index.html` and `site/script.js` when you’re ready.
+The greeting starts the soundtrack (`site/assets/media-web/thinking-out-loud.mp3`) on tap. The header button toggles playback. Music pauses for video and resumes afterward unless the listener paused it. Visitors who open a chapter link can start music from the header. Like the other media, the soundtrack is public.
 # anniversary-web

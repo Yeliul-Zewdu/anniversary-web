@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Manrope:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20270102-4">
+  <link rel="stylesheet" href="styles.css?v=20270102-6">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -237,6 +237,20 @@
         </header>
 
         <div class="firsts-board">
+          <article class="print-card print-card--flower reveal">
+            <span class="tape tape--rose" aria-hidden="true"></span>
+            <div class="player print-media" data-player>
+              <video src="media/IMG_6765.MP4" poster="assets/media-web/IMG_6765-poster.webp" preload="metadata" playsinline aria-label="The first gift I sent you"></video>
+              <button class="player-btn" type="button" aria-label="Play video: the first gift I sent you"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+              <span class="player-tag">The first gift I sent you</span>
+            </div>
+            <div class="print-caption">
+              <small>A little something, from me</small>
+              <h3>The first gift <em>I sent you.</em></h3>
+              <p>A little piece of me, sent your way.</p>
+            </div>
+          </article>
+
           <article class="print-card print-card--date reveal">
             <span class="tape" aria-hidden="true"></span>
             <div class="player print-media" data-player>
@@ -323,9 +337,24 @@
       </div>
     </section>
 
-    <div class="chapter-bridge" aria-label="The toughest part">
-      <span>and then came</span>
-      <p>The toughest part</p>
+    <div class="chapter-bridge" aria-labelledby="toughest-title">
+      <article class="toughest-note">
+        <span class="toughest-note__eyebrow">a page we had to turn together</span>
+        <h2 id="toughest-title">The toughest part</h2>
+        <span class="toughest-note__rule" aria-hidden="true"></span>
+        <p>This wasn’t an easy season for us. There were things we had to face that neither of us would’ve wished for, decisions and emotions that were far too heavy for the moment we were in, and days I wish we could’ve made a little easier. I wouldn’t call any of it beautiful, and I wouldn’t want to relive it. But it’s a part of our story, and I hope when we look back, we remember just how much we had to carry during that time and how much it took to get through it.</p>
+        <div class="toughest-media" aria-label="Memories from that season">
+          <figure><img src="media/IMG_8734.JPG" width="900" height="1600" alt="A memory from a difficult season together" loading="lazy"></figure>
+          <div class="player" data-player>
+            <video src="media/IMG_8408.MP4" poster="assets/media-web/IMG_8408-poster.webp" preload="metadata" playsinline aria-label="A video memory from a difficult season"></video>
+            <button class="player-btn" type="button" aria-label="Play memory video"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+          </div>
+          <div class="player" data-player>
+            <video src="media/IMG_8151.MP4" poster="assets/media-web/IMG_8151-poster.webp" preload="metadata" playsinline aria-label="Another video memory from a difficult season"></video>
+            <button class="player-btn" type="button" aria-label="Play another memory video"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+          </div>
+        </div>
+      </article>
     </div>
 
     <!-- ───────────────────────── 03 · The moments that meant the most ───────────────────────── -->

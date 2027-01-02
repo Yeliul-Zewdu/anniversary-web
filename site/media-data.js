@@ -350,6 +350,13 @@ window.MEDIA_ITEMS = [
     "caption": "A little moment, kept close"
   },
   {
+    "name": "IMG_6850.PNG",
+    "src": "media/IMG_6850.PNG",
+    "kind": "photo",
+    "poster": "",
+    "caption": "No one matters more than you"
+  },
+  {
     "name": "IMG_6935.HEIC",
     "src": "assets/media-web/IMG_6935.webp",
     "kind": "photo",
@@ -602,10 +609,59 @@ window.MEDIA_ITEMS = [
     "caption": "The first flower you gave me"
   },
   {
+    "name": "IMG_8971.MP4",
+    "src": "media/IMG_8971.MP4",
+    "kind": "video",
+    "poster": "assets/media-web/IMG_8971-poster.webp",
+    "caption": "We fell in love very quick"
+  },
+  {
+    "name": "IMG_8972.MP4",
+    "src": "media/IMG_8972.MP4",
+    "kind": "video",
+    "poster": "assets/media-web/IMG_8972-poster.webp",
+    "caption": "Being silly with you"
+  },
+  {
+    "name": "IMG_8973.PNG",
+    "src": "media/IMG_8973.PNG",
+    "kind": "photo",
+    "poster": "",
+    "caption": "Four of my favourite pictures of you"
+  },
+  {
+    "name": "IMG_8974.PNG",
+    "src": "media/IMG_8974.PNG",
+    "kind": "photo",
+    "poster": "",
+    "caption": "You by the water"
+  },
+  {
     "name": "IMG_9915.JPG",
     "src": "media/IMG_9915.JPG",
     "kind": "photo",
     "poster": "",
     "caption": "My favourite picture of you, and your favourite part of your life"
+  },
+  {
+    "name": "video_2027-01-02_16-21-47.mp4",
+    "src": "media/video_2027-01-02_16-21-47.mp4",
+    "kind": "video",
+    "poster": "assets/media-web/video_2027-01-02_16-21-47-poster.webp",
+    "caption": "A night out with you"
+  },
+  {
+    "name": "video_2027-01-02_16-21-52.mp4",
+    "src": "media/video_2027-01-02_16-21-52.mp4",
+    "kind": "video",
+    "poster": "assets/media-web/video_2027-01-02_16-21-52-poster.webp",
+    "caption": "Us, from a different angle"
+  },
+  {
+    "name": "video_2027-01-02_16-21-57.mp4",
+    "src": "media/video_2027-01-02_16-21-57.mp4",
+    "kind": "video",
+    "poster": "assets/media-web/video_2027-01-02_16-21-57-poster.webp",
+    "caption": "Late-night drive home"
   }
 ];

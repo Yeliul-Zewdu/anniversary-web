@@ -2,97 +2,627 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7efe9">
-  <meta name="description" content="A little scrapbook of our first year together.">
-  <title>365 days of you &amp; me ♡</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070c1d">
+  <meta name="description" content="A midnight-blue love letter, scrapbook and camera roll for our first year together.">
+  <title>365 days of you &amp; me</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23081026'/%3E%3Cpath d='M32 49S15 39.5 15 28.7C15 23.6 18.8 20 23.4 20c3.3 0 6.5 1.7 8.6 4.5 2.1-2.8 5.3-4.5 8.6-4.5C45.2 20 49 23.6 49 28.7 49 39.5 32 49 32 49Z' fill='none' stroke='%23e0c08e' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Manrope:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <a class="skip-link" href="#story">Skip to our story</a>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <div class="grain" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="wordmark" href="#home">b + b <span>♡</span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="#chapters">our story</a><a href="#little-things">the little things</a><a href="#gallery">the keepsakes</a><a href="#letter">a note for you</a>
+
+  <!-- Shared SVG bits -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.2C9.8 18.5 4.5 14.7 4.5 10.1 4.5 7.4 6.5 5.5 9 5.5c1.3 0 2.4.6 3 1.8.6-1.2 1.7-1.8 3-1.8 2.5 0 4.5 1.9 4.5 4.6 0 4.6-5.3 8.4-7.5 10.1Z"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12 8 5.2Z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5c.7 5.8 3.7 8.8 9.5 9.5-5.8.7-8.8 3.7-9.5 9.5-.7-5.8-3.7-8.8-9.5-9.5 5.8-.7 8.8-3.7 9.5-9.5Z"/></symbol>
+      <symbol id="i-sprig" viewBox="0 0 120 180"><path d="M22 172C44 128 70 84 104 18"/><path d="M40 136c-18-2-29-12-33-27 17 1 28 11 33 27Z"/><path d="M58 104c-16-7-23-19-22-34 15 5 22 18 22 34Z"/><path d="M53 112c17-3 30-12 38-26-18 0-31 10-38 26Z"/><path d="M74 74c-12-9-16-22-11-36 12 8 15 21 11 36Z"/><path d="M82 60c14-1 26-8 34-21-16-2-28 6-34 21Z"/><path d="M97 31c-7-8-8-17-4-26 7 7 8 16 4 26Z"/></symbol>
+      <symbol id="i-stamp" viewBox="0 0 120 145"><rect x="12" y="12" width="96" height="121" rx="3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4"/><rect x="22" y="22" width="76" height="72" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M34 86c8-20 21-28 37-24 8 2 12 8 11 15-1 8-8 11-15 7-7-4-9-13-4-21"/><path d="M46 100h28" stroke-width="1.4"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="H plus B, back to the top">
+      <span class="brand-name"><span>H</span><i>+</i><span>B</span></span>
+      <small>our first year</small>
+    </a>
+    <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+      <a href="#story">Our story</a>
+      <a href="#firsts">Firsts</a>
+      <a href="#trips">Trips &amp; birthdays</a>
+      <a href="#little-things">Little things</a>
+      <a href="#gallery">Keepsakes</a>
+      <a href="#letter">The letter</a>
     </nav>
-    <span class="anniversary-chip">one year, still my favourite</span>
+    <div class="topbar-side">
+      <span class="year-chip"><i aria-hidden="true"></i>One year, still my favourite</span>
+    </div>
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div class="hero-wash"></div><span class="hero-star star-a">✳</span><span class="hero-star star-b">✦</span><span class="hero-star star-c">♡</span>
-      <div class="hero-copy">
-        <p class="eyebrow">A LITTLE TIME CAPSULE · OUR FIRST YEAR</p>
-        <h1>365 days<br><em>of you &amp; me</em><span class="heart">♡</span></h1>
-        <p class="hero-sub">Every love story has a beginning.<br>Here's ours, in all its blurry, lovely detail.</p>
-        <button class="primary-button" id="open-world">Open our little world <span>↗</span></button>
+    <!-- ───────────────────────── Hero ───────────────────────── -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow hero-glow--rose" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--blue" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--candle" aria-hidden="true"></div>
+      <div class="hero-stars" aria-hidden="true"></div>
+
+      <div class="hero-grid shell">
+        <div class="hero-copy">
+          <p class="hero-script hero-in">for my favourite person</p>
+          <h1 class="hero-title hero-in" id="hero-title">
+            <span class="hero-line hero-line--one">365 days</span>
+            <span class="hero-line hero-line--two"><em>of you</em></span>
+            <span class="hero-line hero-line--three"><i>&amp;</i> <em>me</em></span>
+          </h1>
+          <svg class="hero-swash hero-in" viewBox="0 0 360 26" aria-hidden="true"><path d="M6 17c62-11 132-13 202-6 44 4 92 3 146-5" /><path d="M292 3c10 5 18 10 26 14" opacity=".55"/></svg>
+          <p class="hero-sub hero-in">Every love story has a beginning. Here’s ours, in all its blurry, lovely detail.</p>
+          <div class="hero-actions hero-in">
+            <a class="btn btn--cream" href="#story">
+              <span>Open our little world</span>
+              <span class="btn-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="hero-letter-link" href="#letter">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2C9.8 18.5 4.5 14.7 4.5 10.1 4.5 7.4 6.5 5.5 9 5.5c1.3 0 2.4.6 3 1.8.6-1.2 1.7-1.8 3-1.8 2.5 0 4.5 1.9 4.5 4.6 0 4.6-5.3 8.4-7.5 10.1Z"/></svg>
+              <span>or read the letter I wrote you</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-collage hero-in" aria-label="Photos of us and little keepsakes">
+          <div class="collage-halo" aria-hidden="true"></div>
+          <svg class="collage-sprig" viewBox="0 0 120 180" aria-hidden="true"><use href="#i-sprig"/></svg>
+
+          <figure class="arch-photo">
+            <div class="arch-frame">
+              <img src="media/IMG_4713.PNG" width="900" height="1200" alt="Us together by the water" fetchpriority="high">
+            </div>
+            <figcaption><span>Somewhere worth remembering</span><small>Frame 001</small></figcaption>
+          </figure>
+
+          <figure class="tape-polaroid">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="media/IMG_1362.JPG" width="450" height="600" alt="Us sitting together by the water on a trip" loading="lazy">
+            <figcaption>Somewhere with you</figcaption>
+          </figure>
+
+          <div class="hero-seal" aria-hidden="true">
+            <svg class="seal-ring" viewBox="0 0 120 120">
+              <defs><path id="seal-circle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs>
+              <text><textPath href="#seal-circle" startOffset="0%">OUR FIRST YEAR · 365 DAYS · H + B · </textPath></text>
+            </svg>
+            <span class="seal-core">
+              <svg class="ico" viewBox="0 0 24 24"><use href="#i-heart"/></svg>
+              <small>one<br>year</small>
+            </span>
+          </div>
+
+          <div class="collage-note">
+            <span class="collage-note__tape" aria-hidden="true"></span>
+            <p>my favourite chapter<br>is still <em>you.</em></p>
+          </div>
+
+          <svg class="collage-swash" viewBox="0 0 150 60" aria-hidden="true"><path d="M8 44C38 8 92 2 140 20"/><path d="m128 12 13 8-11 10"/></svg>
+        </div>
       </div>
-      <div class="hero-polaroid polaroid-one"><img src="media/IMG_4713.PNG" alt="Us together by the water"><span>my favourite date of us</span></div>
-      <div class="hero-polaroid polaroid-two"><img src="media/IMG_1362.JPG" alt="Us sitting together on our trip"><span>somewhere with you</span></div>
-      <div class="hero-note">made with love<br>and a camera roll<br>that needs sorting</div>
-      <div class="hero-bottom"><span>SCROLL A LITTLE</span><span>HAWASSA · ADDIS · EVERYWHERE</span></div>
-    </section>
 
-    <section class="intro section-pad" id="chapters">
-      <div class="section-kicker">THE GOOD PART STARTS HERE <span>01 / 05</span></div>
-      <div class="intro-grid"><div><p class="eyebrow">A YEAR IN LITTLE MOMENTS</p><h2>Before “us” was<br><em>even a thing.</em></h2></div><p class="intro-text">One year, a lot of camera roll, and the person who somehow became my favourite part of so many ordinary days. Come on in — I saved the good bits (and some evidence of your nonsense).</p></div>
-      <div class="story-line">
-        <article class="story-card story-early"><div class="story-copy"><span class="chapter-no">01 — THE PREQUEL</span><h3>Before we even<br>knew each other</h3><p>Apparently, our love story started with an Instagram investigation. You’d already seen me in real life while I had absolutely no idea you existed. Very subtle of you, babe.</p><span class="hand-note">the plot was plotting ✎</span></div><figure class="scrap-frame tilt-left"><img src="media/IMG_7721.PNG" alt="A little piece of our early story" loading="lazy"><figcaption>the story, before the hello</figcaption></figure><figure class="small-scrap"><img src="media/IMG_8635.PNG" alt="A little piece of our early story" loading="lazy"><figcaption>tiny clues ♡</figcaption></figure></article>
-        <article class="story-card story-meet"><div class="photo-bleed"><video src="media/IMG_5544.MP4" poster="assets/media-web/IMG_5544-poster.webp" controls preload="metadata" playsinline aria-label="A video from the first time we met"></video><span class="video-label">ROLL THE FIRST HELLO</span></div><div class="story-copy"><span class="chapter-no">02 — AND THEN, HI</span><h3>The first time<br>we met</h3><p>Who would’ve thought that this random day would give me someone I’d end up making all these memories with? I’m really glad we didn’t just walk past each other.</p><span class="hand-note">good timing, finally ♡</span></div></article>
+      <div class="hero-footer shell">
+        <a class="scroll-cue" href="#story"><span class="scroll-line" aria-hidden="true"></span>Scroll to remember</a>
+        <p class="hero-locations"><span>Hawassa</span><i aria-hidden="true"></i><span>Addis</span><i aria-hidden="true"></i><span>Everywhere</span></p>
+      </div>
+
+      <div class="hero-ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>good timing, finally</span><svg class="ico" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+          <span>the plot was plotting</span><svg class="ico" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+          <span>mission: make you smile</span><svg class="ico" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+          <span>next stop: wherever you are</span><svg class="ico" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+          <span>good timing, finally</span><svg class="ico" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+          <span>the plot was plotting</span><svg class="ico" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+          <span>mission: make you smile</span><svg class="ico" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+          <span>next stop: wherever you are</span><svg class="ico" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        </div>
       </div>
     </section>
 
-    <section class="chapter-begin section-pad">
-      <div class="section-kicker">THE BEGINNING OF US <span>02 / 05</span></div>
-      <div class="chapter-heading"><h2>Firsts are<br><em>kind of a big deal.</em></h2><p>Not because everything had to be perfect. Because we were there, figuring each other out as we went.</p></div>
-      <div class="firsts-grid">
-        <article class="first-card first-date"><div class="first-photo"><video src="media/IMG_2482.MP4" poster="assets/media-web/IMG_2482-poster.webp" controls preload="metadata" playsinline aria-label="Video from a favourite date place"></video><span class="image-tag">the place we came back to</span></div><div class="first-text"><span>OUR FIRST DATE (AND THE SECOND)</span><h3>Same place,<br>more butterflies.</h3><p>We don’t have a picture from our first date, but this is the place from our second — now one of my favourites because of it.</p></div></article>
-        <article class="first-card first-flower"><video src="media/IMG_8969.MOV" poster="assets/media-web/IMG_8969-poster.webp" controls preload="metadata" playsinline aria-label="The first flower he gave me" class="flower-media"></video><div class="first-text"><span>A LITTLE SOMETHING</span><h3>The first<br>flower from you.</h3><p>I kept the flower and the Langano rock. You lost the necklace, though. One out of three is still not bad, I guess.</p></div><span class="flower-stamp">kept forever-ish</span></article>
-        <article class="first-card first-trip"><img src="media/IMG_1044.JPG" alt="A quiet moment from our first trip" loading="lazy"><div class="first-text"><span>OUT OF TOWN, TOGETHER</span><h3>Our first trip.</h3><p>One trip turned into more trips, more pictures, and me always being very happy in the passenger seat next to you.</p></div></article>
-        <article class="first-card first-concert"><div class="concert-image"><img src="media/IMG_6085.JPG" alt="Our first concert together" loading="lazy"><span>sound on<br>in my head</span></div><div class="first-text"><span>LOUD MUSIC, GOOD COMPANY</span><h3>Our first<br>concert together!!</h3><p>One of those nights I wish I could put in a little box and keep forever. We definitely need more of these.</p></div></article>
-        <article class="first-card first-sleep"><video src="media/IMG_6446.MP4" poster="assets/media-web/IMG_6446-poster.webp" controls preload="metadata" playsinline aria-label="A memory from a sleepover"></video><div class="first-text"><span>A NEW KIND OF COMFORT</span><h3>Your place started<br>feeling like home.</h3><p>My first sleepover at your place. Somewhere between that and all the little moments, I got really comfortable being myself with you.</p></div></article>
+    <!-- ───────────────────────── 01 · The prequel ───────────────────────── -->
+    <section class="section section--story" id="story" aria-labelledby="story-title">
+      <div class="shell">
+        <header class="chapter-head reveal">
+          <p class="chapter-kicker"><b>Chapter One</b><span aria-hidden="true"></span><i>Before we even knew each other</i></p>
+          <div class="chapter-grid">
+            <h2 class="section-title" id="story-title">Before “us” was <em>even a thing.</em></h2>
+            <div class="chapter-aside">
+              <p>One year, a lot of camera roll, and the person who somehow became my favourite part of so many ordinary days. Come on in — I saved the good bits (and some evidence of your nonsense).</p>
+              <span class="script-sign">the prequel · where it all started</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="story-stack">
+          <article class="story-spread reveal">
+            <div class="chat-stack">
+              <figure class="chat-print chat-print--big">
+                <span class="tape" aria-hidden="true"></span>
+                <img src="media/IMG_7721.PNG" width="900" height="1950" alt="A text conversation from before we were us" loading="lazy">
+                <figcaption>the plot was plotting</figcaption>
+              </figure>
+              <figure class="chat-print chat-print--small">
+                <span class="tape" aria-hidden="true"></span>
+                <img src="media/IMG_8635.PNG" width="420" height="912" alt="An early chat full of clues" loading="lazy">
+                <figcaption>tiny clues</figcaption>
+              </figure>
+              <svg class="doodle-arrow" viewBox="0 0 120 90" aria-hidden="true"><path d="M8 78C26 38 54 18 102 14"/><path d="m88 4 16 10-12 13"/></svg>
+            </div>
+            <div class="journal-card">
+              <span class="journal-no">01</span>
+              <span class="card-label">The prequel</span>
+              <h3>The Instagram <em>stalking era.</em></h3>
+              <p>Before I even knew you existed, you had already found your way to my Instagram. Apparently, our love story started with a little stalking.</p>
+              <span class="hand-note">the plot was plotting</span>
+            </div>
+          </article>
+
+          <article class="story-spread story-spread--reverse reveal">
+            <div class="journal-card">
+              <span class="journal-no">02</span>
+              <span class="card-label">And then, hi</span>
+              <h3>The first time <em>we met.</em></h3>
+              <p>Who would’ve thought that this random day would give me someone I’d end up making all these memories with? I’m really glad we didn’t just walk past each other.</p>
+              <span class="hand-note">good timing, finally</span>
+            </div>
+            <div class="film-frame">
+              <span class="film-sprockets" aria-hidden="true"></span>
+              <div class="player film-player" data-player>
+                <video src="media/IMG_5544.MP4" poster="assets/media-web/IMG_5544-poster.webp" preload="metadata" playsinline aria-label="Video from the first time we met"></video>
+                <button class="player-btn" type="button" aria-label="Play video: the first time we met"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+                <span class="player-tag">Reel 01 · The first hello</span>
+              </div>
+              <span class="film-sprockets" aria-hidden="true"></span>
+              <p class="film-caption"><span>the first time we met</span><small>Hawassa · our beginning</small></p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="trips section-pad">
-      <div class="section-kicker">MORE MEMORIES, MORE US <span>03 / 05</span></div>
-      <div class="trips-top"><div><p class="eyebrow">THE “LET’S GO SOMEWHERE” YEARS</p><h2>We do have a<br><em>leaving-the-house habit.</em></h2></div><p>Back at it again. Another trip, another camera roll, and another reason I’m glad I get the seat next to you.</p></div>
-      <div class="trip-collage"><figure class="trip-main"><img src="media/IMG_1362.JPG" alt="Us on one of our trips" loading="lazy"><figcaption>somewhere with my person <span>✳</span></figcaption></figure><figure class="trip-side"><img src="media/IMG_7428.JPG" alt="A view from a day out together" loading="lazy"><figcaption>another day, another view</figcaption></figure><figure class="trip-lil"><video src="media/IMG_8883.MOV" poster="assets/media-web/IMG_8883-poster.webp" controls preload="metadata" playsinline aria-label="A video from our trip to Hawassa after graduation"></video><figcaption>Hawassa, after grad</figcaption></figure><div class="trip-scribble">next stop:<br>wherever you are</div></div>
-      <div class="birthday-feature"><div class="birthday-media"><video src="media/IMG_6975.MP4" poster="assets/media-web/IMG_6975-poster.webp" controls preload="metadata" playsinline aria-label="A video from the birthday preparations"></video><div class="birthday-stamp">TWO<br>MONTHS!</div></div><div class="birthday-copy"><span class="chapter-no">A VERY IMPORTANT OPERATION</span><h3>Two months.<br><em>TWO MONTHS.</em></h3><p>That’s how long I planned your birthday. All the thinking, hiding things and trying not to ruin the surprise. I hope you know I really wanted to make this one special for you.</p><p class="birthday-small">And then the day finally came. You deserve to be celebrated, always.</p><span class="hand-note">mission: make you smile ✓</span></div></div>
+    <!-- ───────────────────────── 02 · The beginning ───────────────────────── -->
+    <section class="section section--firsts" id="firsts" aria-labelledby="firsts-title">
+      <div class="shell">
+        <header class="chapter-head reveal">
+          <p class="chapter-kicker"><b>Chapter Two</b><span aria-hidden="true"></span><i>The beginning of us</i></p>
+          <div class="chapter-grid">
+            <h2 class="section-title" id="firsts-title">Firsts are <em>kind of a big deal.</em></h2>
+            <div class="chapter-aside">
+              <p>Not because everything had to be perfect. Because we were there, figuring each other out as we went.</p>
+              <span class="script-sign">pinned to the wall, kept close</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="firsts-board">
+          <article class="print-card print-card--date reveal">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="player print-media" data-player>
+              <video src="media/IMG_2482.MP4" poster="assets/media-web/IMG_2482-poster.webp" preload="metadata" playsinline aria-label="Video from the place we came back to"></video>
+              <button class="player-btn" type="button" aria-label="Play video: the place we came back to"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+              <span class="player-tag">Reel 02 · The place we came back to</span>
+            </div>
+            <div class="print-caption">
+              <small>Our first date (and the second)</small>
+              <h3>Same place, <em>more butterflies.</em></h3>
+              <p>We don’t have a picture from our first date, but this is the place from our second — now one of my favourites because of it.</p>
+            </div>
+          </article>
+
+          <article class="print-card print-card--flower reveal">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="player print-media" data-player>
+              <video src="media/IMG_8969.MOV" poster="assets/media-web/IMG_8969-poster.webp" preload="metadata" playsinline aria-label="The first flower he gave me"></video>
+              <button class="player-btn" type="button" aria-label="Play video: the first flower you gave me"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+              <span class="player-tag">Reel 03 · The first flower</span>
+              <span class="seal-badge" aria-hidden="true">kept<br>forever-ish</span>
+            </div>
+            <div class="print-caption">
+              <small>A little something</small>
+              <h3>The first <em>flower from you.</em></h3>
+              <p>I kept the flower and the Langano rock. You lost the necklace, though. One out of three is still not bad, I guess.</p>
+            </div>
+          </article>
+
+          <article class="print-card print-card--trip reveal">
+            <span class="tape tape--rose" aria-hidden="true"></span>
+            <figure class="print-media print-media--photo">
+              <img src="media/IMG_1044.JPG" width="900" height="1600" alt="A quiet moment from our first trip" loading="lazy">
+            </figure>
+            <div class="print-caption">
+              <small>Out of town, together</small>
+              <h3>Our <em>first trip.</em></h3>
+              <p>One trip turned into more trips, more pictures, and me always being very happy in the passenger seat next to you.</p>
+              <span class="hand-note hand-note--ink">out of town, together</span>
+            </div>
+          </article>
+
+          <article class="print-card print-card--concert reveal">
+            <span class="tape tape--gold" aria-hidden="true"></span>
+            <figure class="print-media print-media--photo">
+              <img src="media/IMG_6085.JPG" width="900" height="1600" alt="Us at our first concert together" loading="lazy">
+            </figure>
+            <div class="print-caption">
+              <small>Loud music, good company</small>
+              <h3>Our first <em>concert together.</em></h3>
+              <p>One of those nights I wish I could put in a little box and keep forever. We definitely need more of these.</p>
+              <span class="hand-note hand-note--ink">sound on, in my head</span>
+            </div>
+          </article>
+
+          <article class="print-card print-card--sleep reveal">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="player print-media" data-player>
+              <video src="media/IMG_6446.MP4" poster="assets/media-web/IMG_6446-poster.webp" preload="metadata" playsinline aria-label="A memory from my first sleepover at your place"></video>
+              <button class="player-btn" type="button" aria-label="Play video: my first sleepover at your place"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+              <span class="player-tag">Reel 04 · Your place</span>
+            </div>
+            <div class="print-caption">
+              <small>A new kind of comfort</small>
+              <h3>Your place started <em>feeling like home.</em></h3>
+              <p>My first sleepover at your place. Somewhere between that and all the little moments, I got really comfortable being myself with you.</p>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="meaning section-pad">
-      <div class="section-kicker">THE MOMENTS THAT MEANT THE MOST <span>04 / 05</span></div>
-      <div class="meaning-head"><h2>You showed up.<br><em>I felt that.</em></h2><p>Some things stay with you because of what happened. Some stay because of who was there.</p></div>
-      <div class="meaning-grid"><article class="grad-story"><div class="grad-photo"><video src="media/IMG_3727.MP4" poster="media/IMG_3937.JPG" controls preload="metadata" playsinline aria-label="A video from graduation day"></video><span>HAWASSA, MY GRAD DAY</span></div><div class="grad-caption"><span>THAT LONG JOURNEY, JUST FOR ME</span><h3>You came all the way<br>from Addis to Hawassa.</h3><p>You put aside important things just to be there for my graduation. I was already proud of myself that day, but having you there made it even better. I don’t think you understand how much that meant.</p><b>Thank you for showing up for me. ♡</b></div></article><article class="birthday-day"><img src="assets/media-web/IMG_2505.webp" alt="A thoughtful birthday gift" loading="lazy"><span class="birthday-day-label">MY BIRTHDAY · DIFFERENT CITIES</span><div><span>EVEN FROM FAR AWAY</span><h3>Different cities,<br>same thoughtfulness.</h3><p>You weren’t even in the same city, but somehow you still made sure I felt special. The gifts were so thoughtful. I really did feel loved that day.</p></div></article></div>
-      <div class="anniv-band"><div class="anniv-image"><video src="media/IMG_8898.MP4" poster="assets/media-web/IMG_8898-poster.webp" controls preload="metadata" playsinline aria-label="A video from our first anniversary"></video></div><div><span>365 DAYS, ALL OURS</span><h3>One whole year.<br>And we made it to Hawassa.</h3><p>I don’t know how we got here so quickly, but I’m really happy we did.</p></div><span class="anniv-number">01<br><small>YEAR</small></span></div>
+    <!-- ───────────────────────── 03 · More memories ───────────────────────── -->
+    <section class="section section--trips" id="trips" aria-labelledby="trips-title">
+      <div class="shell">
+        <header class="chapter-head reveal">
+          <p class="chapter-kicker"><b>Chapter Three</b><span aria-hidden="true"></span><i>More memories, more us</i></p>
+          <div class="chapter-grid">
+            <h2 class="section-title" id="trips-title">We do have a <em>leaving-the-house habit.</em></h2>
+            <div class="chapter-aside">
+              <p>Back at it again. Another trip, another camera roll, and another reason I’m glad I get the seat next to you.</p>
+              <span class="script-sign">postcards from us</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="trip-wall reveal">
+          <figure class="trip-lead">
+            <span class="postmark" aria-hidden="true">
+              <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle cx="60" cy="60" r="42"/><path d="M22 60h76M60 22v76"/><path d="M30 38c18 4 42 4 60 0M30 82c18-4 42-4 60 0"/></svg>
+            </span>
+            <img src="media/IMG_1362.JPG" width="1200" height="1600" alt="Us on one of our trips, sitting by the water" loading="lazy">
+            <figcaption><span>Somewhere with my person</span><small>The trips · on the road again</small></figcaption>
+          </figure>
+          <figure class="trip-side">
+            <img src="media/IMG_7428.JPG" width="900" height="1600" alt="A view from a day out together" loading="lazy">
+            <figcaption><span>Another day, another view</span><small>Somewhere out there</small></figcaption>
+          </figure>
+          <div class="trip-video">
+            <div class="film-frame film-frame--soft">
+              <span class="film-sprockets" aria-hidden="true"></span>
+              <div class="player film-player" data-player>
+                <video src="media/IMG_8883.MOV" poster="assets/media-web/IMG_8883-poster.webp" preload="metadata" playsinline aria-label="A video from our trip to Hawassa after graduation"></video>
+                <button class="player-btn" type="button" aria-label="Play video: our trip to Hawassa after graduation"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+                <span class="player-tag">Reel 05 · Hawassa, after grad</span>
+              </div>
+              <span class="film-sprockets" aria-hidden="true"></span>
+            </div>
+          </div>
+          <p class="trip-quote">Next stop:<br><em>wherever you are.</em></p>
+        </div>
+
+        <div class="birthday-panel reveal">
+          <svg class="birthday-sprig" viewBox="0 0 120 180" aria-hidden="true"><use href="#i-sprig"/></svg>
+          <div class="birthday-gallery">
+            <figure class="birthday-photo">
+              <img src="assets/media-web/IMG_6935.webp" width="900" height="1200" alt="The birthday surprise, presents and balloons everywhere" loading="lazy">
+            </figure>
+            <div class="birthday-player">
+              <div class="player" data-player>
+                <video src="media/IMG_6975.MP4" poster="assets/media-web/IMG_6975-poster.webp" preload="metadata" playsinline aria-label="A video from the birthday surprise"></video>
+                <button class="player-btn" type="button" aria-label="Play video: the birthday surprise"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+                <span class="player-tag">Reel 06 · The surprise</span>
+              </div>
+            </div>
+            <span class="seal-badge seal-badge--gold" aria-hidden="true">two<br>months</span>
+          </div>
+          <div class="birthday-copy">
+            <span class="card-label">A very important operation</span>
+            <h3>Two months. <em>Two months.</em></h3>
+            <p>That’s how long I planned your birthday. All the thinking, hiding things and trying not to ruin the surprise. I hope you know I really wanted to make this one special for you.</p>
+            <p class="birthday-small">And then the day finally came. You deserve to be celebrated, always.</p>
+            <span class="hand-note">mission: make you smile</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="little-things section-pad" id="little-things">
-      <div class="section-kicker">A LIST I COULD KEEP ADDING TO <span>THE EVERYDAY STUFF</span></div><div class="little-heading"><p class="eyebrow">THINGS I LOVE ABOUT YOU</p><h2>The small things<br><em>are the big things.</em></h2><p>Tap a note. Some are sweet. Some are simply true.</p></div>
-      <div class="notes-grid" id="notes-grid"></div>
-      <div class="little-photo"><img src="media/IMG_9915.JPG" alt="One of my favourite pictures of you" loading="lazy"><span>you being you, which is kind of the whole thing</span></div>
+    <!-- ───────────────────────── 04 · The moments that meant the most ───────────────────────── -->
+    <section class="section section--meaning" id="moments" aria-labelledby="meaning-title">
+      <div class="shell">
+        <header class="chapter-head chapter-head--center reveal">
+          <p class="chapter-kicker"><b>Chapter Four</b><span aria-hidden="true"></span><i>The moments that meant the most</i></p>
+          <div class="chapter-grid">
+            <h2 class="section-title" id="meaning-title">You showed up. <em>I felt that.</em></h2>
+            <div class="chapter-aside">
+              <p>Some things stay with you because of what happened. Some stay because of who was there.</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="meaning-grid">
+          <article class="grad-story reveal">
+            <div class="grad-media">
+              <span class="film-sprockets" aria-hidden="true"></span>
+              <div class="player grad-player" data-player>
+                <video src="media/IMG_3727.MP4" poster="assets/media-web/IMG_3727-poster.webp" preload="metadata" playsinline aria-label="A video from graduation day"></video>
+                <button class="player-btn" type="button" aria-label="Play video: graduation day"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+                <span class="player-tag">Reel 07 · Hawassa, my grad day</span>
+              </div>
+              <span class="film-sprockets" aria-hidden="true"></span>
+            </div>
+            <div class="grad-copy">
+              <span class="card-label">That long journey, just for me</span>
+              <h3>You came all the way <em>from Addis to Hawassa.</em></h3>
+              <p>You put aside important things just to be there for my graduation. I was already proud of myself that day, but having you there made it even better. I don’t think you understand how much that meant.</p>
+              <blockquote>Thank you for showing up for me.</blockquote>
+            </div>
+          </article>
+
+          <div class="meaning-side">
+            <article class="birthday-day reveal">
+              <figure class="birthday-day__media">
+                <img src="assets/media-web/IMG_2505.webp" width="900" height="1200" alt="A thoughtful birthday gift" loading="lazy">
+                <span class="media-note">from another city</span>
+              </figure>
+              <div class="birthday-day__copy">
+                <span class="card-label">My birthday · different cities</span>
+                <h3>Different cities, <em>same thoughtfulness.</em></h3>
+                <p>You weren’t even in the same city, but somehow you still made sure I felt special. The gifts were so thoughtful. I really did feel loved that day.</p>
+              </div>
+            </article>
+
+            <aside class="year-stats reveal" aria-label="Our first year in numbers">
+              <span class="card-label">The year, in numbers</span>
+              <dl>
+                <div><dt>365</dt><dd>days of us</dd></div>
+                <div><dt>05</dt><dd>chapters</dd></div>
+                <div><dt>95</dt><dd>keepsakes</dd></div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+
+        <article class="anniv-band reveal">
+          <span class="anniv-script" aria-hidden="true">one</span>
+          <div class="anniv-media">
+            <div class="player" data-player>
+              <video src="media/IMG_8898.MP4" poster="assets/media-web/IMG_8898-poster.webp" preload="metadata" playsinline aria-label="A video from our first anniversary"></video>
+              <button class="player-btn" type="button" aria-label="Play video: our first anniversary"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+              <span class="player-tag">Reel 08 · Our first anniversary</span>
+            </div>
+          </div>
+          <div class="anniv-copy">
+            <span class="card-label">365 days, all ours</span>
+            <h3>One whole year. <em>And we made it to Hawassa.</em></h3>
+            <p>I don’t know how we got here so quickly, but I’m really happy we did.</p>
+          </div>
+          <div class="anniv-number" aria-hidden="true"><small>Year</small><span>01</span></div>
+        </article>
+      </div>
     </section>
 
-    <section class="gallery-section section-pad" id="gallery">
-      <div class="section-kicker">THE CAMERA ROLL, LOVINGLY EDITED <span>OPEN ANYTHING</span></div><div class="gallery-header"><div><p class="eyebrow">OUR LITTLE COLLECTION</p><h2>Proof we had<br><em>a very good year.</em></h2></div><p>Random pictures, videos, silly moments, and memories that don’t need a special occasion to matter. The screenshots helped me with the story; these are the actual keepsakes.</p></div>
-      <div class="gallery-filters" role="group" aria-label="Filter memories"><button class="filter active" data-filter="all">Everything</button><button class="filter" data-filter="photo">Photos</button><button class="filter" data-filter="video">Videos</button></div>
-      <div class="memory-gallery" id="memory-gallery"></div><button class="load-more" id="load-more">Show more memories <span>＋</span></button>
+    <!-- ───────────────────────── 05 · Things I love about you ───────────────────────── -->
+    <section class="section section--notes" id="little-things" aria-labelledby="notes-title">
+      <div class="shell">
+        <header class="notes-head reveal">
+          <p class="notes-kicker"><b>The little things</b><span aria-hidden="true"></span><i>a list I could keep adding to</i></p>
+          <h2 class="section-title" id="notes-title">The small things <em>are the big things.</em></h2>
+          <p>Not a numbered list. Just little things I probably don’t tell you enough. Open a note, like unfolding a tiny letter.</p>
+        </header>
+        <div class="notes-meter reveal">
+          <span id="notes-count" aria-live="polite">0 of 11 notes opened</span>
+          <span class="notes-meter__line" aria-hidden="true"></span>
+          <button class="text-btn" id="notes-toggle-all" type="button">Open all notes</button>
+        </div>
+        <div class="notes-grid" id="notes-grid">
+          <figure class="note-photo reveal">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="media/IMG_9915.JPG" width="600" height="800" alt="You on the bike, one of my favourite pictures of you" loading="lazy">
+            <figcaption>You being you, which is kind of the whole thing.</figcaption>
+          </figure>
+        </div>
+      </div>
     </section>
 
-    <section class="future section-pad"><div class="future-orbit">✳ &nbsp; ♡ &nbsp; ✦ &nbsp; ♡ &nbsp; ✳</div><p class="eyebrow">TO BE CONTINUED, OBVIOUSLY</p><h2>Things we still<br><em>have to do...</em></h2><p class="future-sub">Our story isn’t finished. We’re barely getting started.</p><div class="bucket-list"><span>places we haven’t travelled to yet</span><span>concerts we haven’t attended</span><span>birthdays we haven’t celebrated together</span><span>restaurants we haven’t tried</span><span>pictures we haven’t taken</span><span>stories we haven’t made</span><span>a thousand more ordinary days together</span></div><div class="future-end">I’ll save you a seat <span>♡</span></div></section>
+    <!-- ───────────────────────── Gallery ───────────────────────── -->
+    <section class="section section--gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="shell">
+        <header class="chapter-head chapter-head--center reveal">
+          <p class="chapter-kicker"><b>From the camera roll</b><span aria-hidden="true"></span><i>lovingly kept, barely edited</i></p>
+          <div class="chapter-grid">
+            <h2 class="section-title" id="gallery-title">Proof we had <em>a very good year.</em></h2>
+            <div class="chapter-aside">
+              <p>Random pictures, videos, silly moments, and memories that don’t need a special occasion to matter. Every blurry frame, every silly clip, every ordinary Tuesday — all in one place.</p>
+            </div>
+          </div>
+        </header>
 
-    <section class="letter-section section-pad" id="letter"><div class="section-kicker">ONE LAST THING <span>OPEN WHENEVER</span></div><div class="letter-wrap"><div class="letter-deco">✳</div><div class="envelope" id="envelope"><div class="envelope-back"></div><div class="letter-paper"><span class="letter-date">A NOTE FOR YOU · OUR FIRST YEAR</span><h2>Before you<br><em>leave...</em></h2><div class="letter-text"><p>I don’t have some perfectly written speech for you. I just know that this year gave me so many moments I wouldn’t trade for anything.</p><p>From you finding my Instagram before we even knew each other, to all the places we’ve been, all the things we’ve celebrated, and all the random little moments in between.</p><p>I love that I have all these pictures to look back at. Some are beautiful, some are blurry, some are ridiculous, and some probably shouldn’t see the light of day. But they’re ours.</p><p>I know we still have a lot to figure out, and life doesn’t always go according to plan. I just hope we keep making room for each other in all the craziness.</p><p>And please, let’s take more pictures. We clearly need more evidence of how cute we are.</p><p>Happy one year, baby.<br>I love you. ♡</p></div><img class="letter-photo" src="media/IMG_8967.JPG" alt="Your first letter and birthday gift" loading="lazy"><span class="signature">yours, always-ish <span>♡</span></span></div><button class="envelope-flap" aria-label="Open love letter"><span>OPEN MY NOTE</span><b>♡</b></button><div class="envelope-front"></div></div><p class="letter-hint">tap the envelope to open your letter</p></div></section>
+        <div class="gallery-tools reveal">
+          <div class="gallery-filters" role="group" aria-label="Filter memories">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All memories <span data-count="all">95</span></button>
+            <button class="filter" type="button" data-filter="photo" aria-pressed="false">Photos <span data-count="photo">28</span></button>
+            <button class="filter" type="button" data-filter="video" aria-pressed="false">Videos <span data-count="video">67</span></button>
+          </div>
+          <p class="gallery-count" id="gallery-count" aria-live="polite">Showing 16 of 95 memories</p>
+        </div>
+
+        <div class="memory-gallery" id="memory-gallery"></div>
+        <div class="gallery-more">
+          <button class="btn btn--outline" id="load-more" type="button">
+            <span>Show more memories</span>
+            <span class="btn-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Future bucket list ───────────────────────── -->
+    <section class="section section--future" id="future" aria-labelledby="future-title">
+      <div class="future-stars" aria-hidden="true"></div>
+      <svg class="future-moon" viewBox="0 0 180 180" aria-hidden="true"><path d="M118 18c-34 8-58 38-58 73 0 41 34 75 75 75 8 0 16-1 23-4-18 12-40 19-64 19-59 0-107-48-107-107C-13 38 46-11 118 18Z"/></svg>
+      <svg class="future-sprig" viewBox="0 0 120 180" aria-hidden="true"><use href="#i-sprig"/></svg>
+      <div class="shell future-inner">
+        <p class="future-kicker reveal"><span aria-hidden="true"></span>To be continued, obviously<span aria-hidden="true"></span></p>
+        <h2 class="section-title reveal" id="future-title">Things we still <em>have to do...</em></h2>
+        <p class="future-sub reveal">Our story isn’t finished. We’re barely getting started.</p>
+
+        <div class="future-layout reveal">
+          <ul class="bucket-list">
+            <li><span>01</span>Places we haven’t travelled to yet</li>
+            <li><span>02</span>Concerts we haven’t attended</li>
+            <li><span>03</span>Birthdays we haven’t celebrated together</li>
+            <li><span>04</span>Restaurants we haven’t tried</li>
+            <li><span>05</span>Pictures we haven’t taken</li>
+            <li><span>06</span>Stories we haven’t made</li>
+            <li><span>07</span>A thousand more ordinary days together</li>
+          </ul>
+          <figure class="future-polaroid">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="future-polaroid__blank">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>
+              <span>reserved for us</span>
+            </div>
+            <figcaption>whatever comes next</figcaption>
+          </figure>
+        </div>
+
+        <p class="future-end reveal">I’ll save you a seat.</p>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── The letter ───────────────────────── -->
+    <section class="section section--letter" id="letter" aria-labelledby="letter-section-title">
+      <div class="shell">
+        <header class="letter-intro reveal">
+          <p class="notes-kicker"><b>One last thing</b><span aria-hidden="true"></span><i>open whenever</i></p>
+          <h2 class="section-title" id="letter-section-title">Whenever you’re ready, <em>open this.</em></h2>
+          <p>A letter for the end of our first year — and for every year after.</p>
+        </header>
+
+        <div class="letter-stage reveal">
+          <button class="envelope" id="envelope" type="button" aria-label="Open the letter" aria-haspopup="dialog" aria-controls="letter-dialog">
+            <span class="envelope-back" aria-hidden="true"></span>
+            <span class="envelope-peek" aria-hidden="true"><i>For you, always</i></span>
+            <span class="envelope-front" aria-hidden="true"></span>
+            <span class="envelope-flap" aria-hidden="true"></span>
+            <span class="envelope-seal" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24"><use href="#i-heart"/></svg>
+              <b>H + B</b>
+            </span>
+            <span class="envelope-address" aria-hidden="true"><i>To my favourite person</i><small>Handle with care</small></span>
+          </button>
+          <p class="letter-hint"><span aria-hidden="true"></span>Tap the seal to open your letter</p>
+        </div>
+      </div>
+    </section>
   </main>
-  <nav class="mobile-dock" aria-label="Quick navigation"><a href="#chapters" aria-label="Our story"><b>01</b><span>story</span></a><a href="#little-things" aria-label="Little things"><b>♡</b><span>notes</span></a><a href="#gallery" aria-label="Memory gallery"><b>▦</b><span>memories</span></a><a href="#letter" aria-label="Love letter"><b>✉</b><span>letter</span></a></nav>
-  <footer><a href="#home">b + b ♡</a><span>365 days down. A whole lot more to go.</span><a href="#home">BACK TO THE TOP ↑</a></footer>
 
-  <dialog class="lightbox" id="lightbox"><button class="close-lightbox" aria-label="Close">×</button><div class="lightbox-content"></div><p class="lightbox-caption"></p><button class="lightbox-prev" aria-label="Previous memory">‹</button><button class="lightbox-next" aria-label="Next memory">›</button></dialog>
+  <footer class="footer">
+    <a class="brand" href="#home" aria-label="H plus B, back to the top">
+      <span class="brand-name"><span>H</span><i>+</i><span>B</span></span>
+      <small>our first year</small>
+    </a>
+    <p class="footer-line">365 days down. A whole lot more to go.</p>
+    <a class="footer-top" href="#home">Back to the top <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5m0 0-6 6m6-6 6 6"/></svg></a>
+  </footer>
+
+  <nav class="mobile-dock" aria-label="Quick navigation">
+    <a href="#story" data-dock="story" aria-label="Our story">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c2.7-.8 5.3-.4 8 1 2.7-1.4 5.3-1.8 8-1v13c-2.7-.8-5.3-.4-8 1-2.7-1.4-5.3-1.8-8-1v-13Z"/><path d="M12 6.5v13"/></svg>
+      <span>Story</span>
+    </a>
+    <a href="#little-things" data-dock="little-things" aria-label="Little things I love about you">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2C9.8 18.5 4.5 14.7 4.5 10.1 4.5 7.4 6.5 5.5 9 5.5c1.3 0 2.4.6 3 1.8.6-1.2 1.7-1.8 3-1.8 2.5 0 4.5 1.9 4.5 4.6 0 4.6-5.3 8.4-7.5 10.1Z"/></svg>
+      <span>Little things</span>
+    </a>
+    <a href="#gallery" data-dock="gallery" aria-label="Memory gallery">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="9" r="1.6"/><path d="m5 17 5-4.5 3.2 2.8L16 12l4 4"/></svg>
+      <span>Keepsakes</span>
+    </a>
+    <a href="#letter" data-dock="letter" aria-label="The letter">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+      <span>Letter</span>
+    </a>
+  </nav>
+
+  <!-- Full-screen memory viewer -->
+  <dialog class="lightbox" id="lightbox" aria-label="Memory viewer">
+    <div class="lightbox-top">
+      <span class="lightbox-count" id="lightbox-count">01 / 95</span>
+      <button class="icon-btn close-lightbox" type="button" aria-label="Close viewer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="lightbox-stage">
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous memory"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg></button>
+      <div class="lightbox-content"></div>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Next memory"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg></button>
+    </div>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </dialog>
+
+  <!-- The opened letter -->
+  <dialog class="letter-dialog" id="letter-dialog" aria-labelledby="letter-title">
+    <button class="letter-close" type="button" aria-label="Close the letter"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <article class="letter-sheet">
+      <header class="letter-head">
+        <span>A note for you · Our first year</span>
+        <span class="letter-monogram" aria-hidden="true">H + B</span>
+      </header>
+      <h2 id="letter-title">Before you <em>leave...</em></h2>
+      <div class="letter-body">
+        <p>I’ve been sitting here trying to figure out how to put an entire year of loving you into a few paragraphs, and honestly, I don’t think I can. But I’ll try.</p>
+        <p>It’s still so funny to me that you found my Instagram before we even knew each other. I wonder what you thought of me back then. Did you ever imagine that one day we’d have all these pictures together? That we’d know so much about each other, become such a big part of each other’s lives, and eventually find ourselves celebrating a whole year together?</p>
+        <p>Because I definitely didn’t see you coming. And I’m so glad you did.</p>
+        <p>Going through all these pictures made me realize how much we’ve actually done together. All the places we’ve been, the things we’ve celebrated, the stupid things we’ve laughed about, and the little moments that probably meant nothing to anyone else but meant everything to me.</p>
+        <p>And somewhere between all of that, you became the person I want to tell everything to. Whenever something funny happens, I immediately think about how you’d react. Whenever something good happens, I want you to know. And sometimes, even when I have absolutely nothing to say, I just want to hear your voice.</p>
+        <p>I love how familiar you’ve become to me. I love knowing the little things about you that someone who’s just met you would never notice. I love being able to look at you and sometimes already know what you’re thinking. And I love that after a whole year, there are still things about you that make me fall for you all over again.</p>
+        <figure class="letter-keepsake">
+          <span class="tape" aria-hidden="true"></span>
+          <img src="media/IMG_8967.JPG" width="900" height="1600" alt="The birthday gift and the first letter you wrote me" loading="lazy">
+          <figcaption>The first letter you ever wrote me</figcaption>
+        </figure>
+        <p>I don’t think you realize how much this means to me. There’s something so special about knowing that at some point, you sat down, thought about me, and took the time to put your feelings into words. And now I get to keep that little piece of you for as long as I want. I hope that years from now, I’ll still have it somewhere, and we’ll get to read it together and laugh about how we were back then.</p>
+        <p>I know this year hasn’t been perfect. We’ve had our differences, our misunderstandings, and moments when loving each other probably took a little more patience than usual. I know I haven’t always been the easiest person to deal with either, and there are things I’m still learning about how to love you better.</p>
+        <p>But I want to keep learning.</p>
+        <p>I want to know you through all the different versions of yourself you’ll grow into. I want to be there when the things you’ve been dreaming about finally happen. I want to celebrate your wins, annoy you when you’re taking yourself too seriously, and hold you a little longer on the days when everything feels like too much.</p>
+        <p>And as much as I’m excited about all the big things we might do together someday, I’m equally excited about the ordinary stuff. Going out to eat and spending forever deciding where to go, laughing at something incredibly stupid, taking random pictures of you when you’re not paying attention, and getting to sit next to you without either of us having to say anything.</p>
+        <p>I think that’s one of my favorite things about us. How even the most uneventful day can become something I miss simply because you were there.</p>
+        <p>I don’t know exactly what the next few years have in store for us. We both have so much growing to do, so many things to figure out, and so much life ahead of us. I just really hope that through all of it, we keep finding our way back to each other and making room for us.</p>
+        <p>And please, let’s take more pictures. Even on the days we don’t look our best. Even when we’re doing absolutely nothing. I want to have an unnecessarily large collection of memories with you. Besides, we clearly need more evidence of how ridiculously cute we are.</p>
+        <p>Thank you for finding my Instagram. Thank you for getting to know me, for putting up with me, for loving me, and for giving me a year that I’ll always be a little sentimental about.</p>
+        <p>If I could go back and tell the version of me who was just getting to know you how much you would eventually mean to me, I don’t think he’d believe me.</p>
+        <p>And honestly, sometimes I still can’t believe I get to call you mine.</p>
+        <p class="letter-last">Happy one year, baby.<br>I loved getting to know you. I love knowing you. And I can’t wait to see who we become together.<br>I love you. So, so much.</p>
+      </div>
+      <footer class="letter-sign">
+        <span class="signature">yours, always-ish</span>
+        <span class="letter-seal" aria-hidden="true">H + B</span>
+      </footer>
+    </article>
+  </dialog>
+
   <script src="media-data.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
-
-

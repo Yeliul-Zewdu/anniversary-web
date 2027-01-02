@@ -38,6 +38,15 @@
       font: 400 clamp(2rem, min(10.8vw, 13vh), 6rem)/1.05 var(--serif);
       letter-spacing: -.035em; outline-offset: -6px;
     }
+    #greeting img {
+      height: min(42vh, 70vw, 380px);
+      height: min(42svh, 70vw, 380px);
+      width: auto;
+      margin: 0 auto min(1.5vh, 16px);
+      pointer-events: none;
+      -webkit-mask-image: linear-gradient(#000 0% 81%, transparent);
+      mask-image: linear-gradient(#000 0% 81%, transparent);
+    }
     #greeting button:focus-visible { outline: none; text-shadow: 0 0 30px #f7e4c133; }
     #greeting em { display: block; color: var(--gold-light); font-size: min(.96em, 9.65vw); line-height: 1.16; }
     @keyframes night-glow { from { transform: translate(-6%, -4%); } to { transform: translate(10%, 6%); } }
@@ -49,7 +58,10 @@
 </head>
 <body>
   <dialog id="greeting" aria-label="Welcome">
-    <button type="button" aria-label="Hello my beautiful stranger. Continue to the scrapbook.">Hello <em>my beautiful stranger</em></button>
+    <button type="button" aria-label="Hello my beautiful stranger. Continue to the scrapbook.">
+      <img src="assets/media-web/beautiful-stranger.webp" width="560" height="864" alt="" fetchpriority="high">
+      Hello <em>my beautiful stranger</em>
+    </button>
   </dialog>
   <script>
     (() => {

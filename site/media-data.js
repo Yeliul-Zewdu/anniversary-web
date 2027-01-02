@@ -4,7 +4,7 @@ window.MEDIA_ITEMS = [
     "src": "media/IMG_1041.MP4",
     "kind": "video",
     "poster": "assets/media-web/IMG_1041-poster.webp",
-    "caption": "A little video from our camera roll"
+    "caption": "Our first trip"
   },
   {
     "name": "IMG_1042.MP4",
@@ -25,49 +25,49 @@ window.MEDIA_ITEMS = [
     "src": "media/IMG_1047.MP4",
     "kind": "video",
     "poster": "assets/media-web/IMG_1047-poster.webp",
-    "caption": "A little moment, kept close"
+    "caption": "Our first trip"
   },
   {
     "name": "IMG_1057.MP4",
     "src": "media/IMG_1057.MP4",
     "kind": "video",
     "poster": "assets/media-web/IMG_1057-poster.webp",
-    "caption": "A little moment, kept close"
+    "caption": "Our first trip"
   },
   {
     "name": "IMG_1058.MP4",
     "src": "media/IMG_1058.MP4",
     "kind": "video",
     "poster": "assets/media-web/IMG_1058-poster.webp",
-    "caption": "A little moment, kept close"
+    "caption": "Our first trip"
   },
   {
     "name": "IMG_1081.MP4",
     "src": "media/IMG_1081.MP4",
     "kind": "video",
     "poster": "assets/media-web/IMG_1081-poster.webp",
-    "caption": "A little moment, kept close"
+    "caption": "The day you introduced me to the greener side of life"
   },
   {
     "name": "IMG_1089.MP4",
     "src": "media/IMG_1089.MP4",
     "kind": "video",
     "poster": "assets/media-web/IMG_1089-poster.webp",
-    "caption": "Caught red handed"
+    "caption": "Our first trip — caught red handed"
   },
   {
     "name": "IMG_1090.MP4",
     "src": "media/IMG_1090.MP4",
     "kind": "video",
     "poster": "assets/media-web/IMG_1090-poster.webp",
-    "caption": "A little moment, kept close"
+    "caption": "Our first trip"
   },
   {
     "name": "IMG_1130.MP4",
     "src": "media/IMG_1130.MP4",
     "kind": "video",
     "poster": "assets/media-web/IMG_1130-poster.webp",
-    "caption": "A little moment, kept close"
+    "caption": "Our first trip"
   },
   {
     "name": "IMG_1181.MOV",
@@ -88,21 +88,21 @@ window.MEDIA_ITEMS = [
     "src": "media/IMG_1199.MP4",
     "kind": "video",
     "poster": "assets/media-web/IMG_1199-poster.webp",
-    "caption": "A little moment, kept close"
+    "caption": "Our first trip"
   },
   {
     "name": "IMG_1228.HEIC",
     "src": "assets/media-web/IMG_1228.webp",
     "kind": "photo",
     "poster": "",
-    "caption": "A little moment, kept close"
+    "caption": "Our first trip"
   },
   {
     "name": "IMG_1232.MOV",
     "src": "media/IMG_1232.MOV",
     "kind": "video",
     "poster": "assets/media-web/IMG_1232-poster.webp",
-    "caption": "A little moment, kept close"
+    "caption": "Our first trip"
   },
   {
     "name": "IMG_1362.JPG",

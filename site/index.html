@@ -38,7 +38,8 @@
     <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
       <a href="#story">Our story</a>
       <a href="#firsts">Firsts</a>
-      <a href="#trips">Trips &amp; birthdays</a>
+      <a href="#moments">Moments</a>
+      <a href="#trips">Trips</a>
       <a href="#little-things">Little things</a>
       <a href="#gallery">Keepsakes</a>
       <a href="#letter">The letter</a>
@@ -213,7 +214,7 @@
               <span class="journal-no">03</span>
               <span class="card-label">And then, hi</span>
               <h3>The first time <em>we met.</em></h3>
-              <p>Who would’ve thought that this random day would give me someone I’d end up making all these memories with? I’m really glad we didn’t just walk past each other.</p>
+              <p>And just like that, the boy who had already noticed me finally became someone I got to know. Now that I know you the way I do, I wish I could relive that day just to experience meeting you for the first time again. Maybe this time I'd pay a little more attention to the way you looked at me, because I still wonder if you could tell that day how much I was going to love you. I certainly couldn't.</p>
               <span class="hand-note">good timing, finally</span>
             </div>
           </article>
@@ -267,9 +268,23 @@
 
           <article class="print-card print-card--trip reveal">
             <span class="tape tape--rose" aria-hidden="true"></span>
-            <figure class="print-media print-media--photo">
-              <img src="media/IMG_1044.JPG" width="900" height="1600" alt="A quiet moment from our first trip" loading="lazy">
-            </figure>
+            <div class="print-media print-media--stack">
+              <button class="trip-stack-btn" id="first-trip-trigger" type="button" aria-label="Open all 13 photos and videos from our first trip">
+                <span class="trip-stack-card trip-stack-card--back" aria-hidden="true">
+                  <img src="assets/media-web/IMG_1228.webp" width="900" height="1200" alt="" loading="lazy">
+                </span>
+                <span class="trip-stack-card trip-stack-card--mid" aria-hidden="true">
+                  <img src="media/IMG_1044.JPG" width="900" height="1600" alt="" loading="lazy">
+                </span>
+                <span class="trip-stack-card trip-stack-card--front">
+                  <img src="media/IMG_1362.JPG" width="1200" height="1600" alt="Us sitting together by the water on our first trip" loading="lazy">
+                </span>
+                <span class="stack-pill">
+                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="13" height="13" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                  <span>13 memories · Open album</span>
+                </span>
+              </button>
+            </div>
             <div class="print-caption">
               <small>Out of town, together</small>
               <h3>Our <em>first trip.</em></h3>
@@ -300,7 +315,7 @@
             </div>
             <div class="print-caption">
               <small>A new kind of comfort</small>
-              <h3>Your place started <em>feeling like home.</em></h3>
+              <h3>Your place slowly grew on me and became somewhere I always <em>looked forward to going.</em></h3>
               <p>My first sleepover at your place. Somewhere between that and all the little moments, I got really comfortable being myself with you.</p>
             </div>
           </article>
@@ -308,77 +323,11 @@
       </div>
     </section>
 
-    <!-- ───────────────────────── 03 · More memories ───────────────────────── -->
-    <section class="section section--trips" id="trips" aria-labelledby="trips-title">
-      <div class="shell">
-        <header class="chapter-head reveal">
-          <p class="chapter-kicker"><b>Chapter Three</b><span aria-hidden="true"></span><i>More memories, more us</i></p>
-          <div class="chapter-grid">
-            <h2 class="section-title" id="trips-title">We do have a <em>leaving-the-house habit.</em></h2>
-            <div class="chapter-aside">
-              <p>Back at it again. Another trip, another camera roll, and another reason I’m glad I get the seat next to you.</p>
-              <span class="script-sign">postcards from us</span>
-            </div>
-          </div>
-        </header>
-
-        <div class="trip-wall reveal">
-          <figure class="trip-lead">
-            <span class="postmark" aria-hidden="true">
-              <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle cx="60" cy="60" r="42"/><path d="M22 60h76M60 22v76"/><path d="M30 38c18 4 42 4 60 0M30 82c18-4 42-4 60 0"/></svg>
-            </span>
-            <img src="media/IMG_1362.JPG" width="1200" height="1600" alt="Us on one of our trips, sitting by the water" loading="lazy">
-            <figcaption><span>Somewhere with my person</span><small>The trips · on the road again</small></figcaption>
-          </figure>
-          <figure class="trip-side">
-            <img src="media/IMG_7428.JPG" width="900" height="1600" alt="A view from a day out together" loading="lazy">
-            <figcaption><span>Another day, another view</span><small>Somewhere out there</small></figcaption>
-          </figure>
-          <div class="trip-video">
-            <div class="film-frame film-frame--soft">
-              <span class="film-sprockets" aria-hidden="true"></span>
-              <div class="player film-player" data-player>
-                <video src="media/IMG_8883.MOV" poster="assets/media-web/IMG_8883-poster.webp" preload="metadata" playsinline aria-label="A video from our trip to Hawassa after graduation"></video>
-                <button class="player-btn" type="button" aria-label="Play video: our trip to Hawassa after graduation"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
-                <span class="player-tag">Reel 05 · Hawassa, after grad</span>
-              </div>
-              <span class="film-sprockets" aria-hidden="true"></span>
-            </div>
-          </div>
-          <p class="trip-quote">Next stop:<br><em>wherever you are.</em></p>
-        </div>
-
-        <div class="birthday-panel reveal">
-          <svg class="birthday-sprig" viewBox="0 0 120 180" aria-hidden="true"><use href="#i-sprig"/></svg>
-          <div class="birthday-gallery">
-            <figure class="birthday-photo">
-              <img src="assets/media-web/IMG_6935.webp" width="900" height="1200" alt="The birthday surprise, presents and balloons everywhere" loading="lazy">
-            </figure>
-            <div class="birthday-player">
-              <div class="player" data-player>
-                <video src="media/IMG_6975.MP4" poster="assets/media-web/IMG_6975-poster.webp" preload="metadata" playsinline aria-label="A video from the birthday surprise"></video>
-                <button class="player-btn" type="button" aria-label="Play video: the birthday surprise"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
-                <span class="player-tag">Reel 06 · The surprise</span>
-              </div>
-            </div>
-            <span class="seal-badge seal-badge--gold" aria-hidden="true">two<br>months</span>
-          </div>
-          <div class="birthday-copy">
-            <span class="card-label">A very important operation</span>
-            <h3>Two months. <em>Two months.</em></h3>
-            <p>That’s how long I planned your birthday. All the thinking, hiding things and trying not to ruin the surprise. I hope you know I really wanted to make this one special for you.</p>
-            <p class="birthday-small">And then the day finally came. You deserve to be celebrated, always.</p>
-            <span class="hand-note">mission: make you smile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ───────────────────────── 04 · The moments that meant the most ───────────────────────── -->
+    <!-- ───────────────────────── 03 · The moments that meant the most ───────────────────────── -->
     <section class="section section--meaning" id="moments" aria-labelledby="meaning-title">
       <div class="shell">
         <header class="chapter-head chapter-head--center reveal">
-          <p class="chapter-kicker"><b>Chapter Four</b><span aria-hidden="true"></span><i>The moments that meant the most</i></p>
+          <p class="chapter-kicker"><b>Chapter Three</b><span aria-hidden="true"></span><i>The moments that meant the most</i></p>
           <div class="chapter-grid">
             <h2 class="section-title" id="meaning-title">You showed up. <em>I felt that.</em></h2>
             <div class="chapter-aside">
@@ -394,7 +343,7 @@
               <div class="player grad-player" data-player>
                 <video src="media/IMG_3727.MP4" poster="assets/media-web/IMG_3727-poster.webp" preload="metadata" playsinline aria-label="A video from graduation day"></video>
                 <button class="player-btn" type="button" aria-label="Play video: graduation day"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
-                <span class="player-tag">Reel 07 · Hawassa, my grad day</span>
+                <span class="player-tag">Reel 05 · Hawassa, my grad day</span>
               </div>
               <span class="film-sprockets" aria-hidden="true"></span>
             </div>
@@ -436,7 +385,7 @@
             <div class="player" data-player>
               <video src="media/IMG_8898.MP4" poster="assets/media-web/IMG_8898-poster.webp" preload="metadata" playsinline aria-label="A video from our first anniversary"></video>
               <button class="player-btn" type="button" aria-label="Play video: our first anniversary"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
-              <span class="player-tag">Reel 08 · Our first anniversary</span>
+              <span class="player-tag">Reel 06 · Our first anniversary</span>
             </div>
           </div>
           <div class="anniv-copy">
@@ -446,6 +395,72 @@
           </div>
           <div class="anniv-number" aria-hidden="true"><small>Year</small><span>01</span></div>
         </article>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── 04 · More memories ───────────────────────── -->
+    <section class="section section--trips" id="trips" aria-labelledby="trips-title">
+      <div class="shell">
+        <header class="chapter-head reveal">
+          <p class="chapter-kicker"><b>Chapter Four</b><span aria-hidden="true"></span><i>More memories, more us</i></p>
+          <div class="chapter-grid">
+            <h2 class="section-title" id="trips-title">Our little trips <em>and everything in between.</em></h2>
+            <div class="chapter-aside">
+              <p>Back at it again. Another trip, another camera roll, and another reason I’m glad I get the seat next to you.</p>
+              <span class="script-sign">postcards from us</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="trip-wall reveal">
+          <figure class="trip-lead">
+            <span class="postmark" aria-hidden="true">
+              <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle cx="60" cy="60" r="42"/><path d="M22 60h76M60 22v76"/><path d="M30 38c18 4 42 4 60 0M30 82c18-4 42-4 60 0"/></svg>
+            </span>
+            <img src="media/IMG_1362.JPG" width="1200" height="1600" alt="Us on one of our trips, sitting by the water" loading="lazy">
+            <figcaption><span>Somewhere with my person</span><small>The trips · on the road again</small></figcaption>
+          </figure>
+          <figure class="trip-side">
+            <img src="media/IMG_4707.JPG" width="1080" height="1920" alt="A view from a day out together" loading="lazy">
+            <figcaption><span>Another day, another view</span><small>Somewhere out there</small></figcaption>
+          </figure>
+          <div class="trip-video">
+            <div class="film-frame film-frame--soft">
+              <span class="film-sprockets" aria-hidden="true"></span>
+              <div class="player film-player" data-player>
+                <video src="media/IMG_8883.MOV" poster="assets/media-web/IMG_8883-poster.webp" preload="metadata" playsinline aria-label="A video from our trip to Hawassa after graduation"></video>
+                <button class="player-btn" type="button" aria-label="Play video: our trip to Hawassa after graduation"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+                <span class="player-tag">Reel 07 · Hawassa, after grad</span>
+              </div>
+              <span class="film-sprockets" aria-hidden="true"></span>
+            </div>
+          </div>
+          <p class="trip-quote">Next stop:<br><em>wherever you are.</em></p>
+        </div>
+
+        <div class="birthday-panel reveal">
+          <svg class="birthday-sprig" viewBox="0 0 120 180" aria-hidden="true"><use href="#i-sprig"/></svg>
+          <div class="birthday-gallery">
+            <figure class="birthday-photo">
+              <img src="assets/media-web/IMG_6935.webp" width="900" height="1200" alt="The birthday surprise, presents and balloons everywhere" loading="lazy">
+            </figure>
+            <div class="birthday-player">
+              <div class="player" data-player>
+                <video src="media/IMG_6975.MP4" poster="assets/media-web/IMG_6975-poster.webp" preload="metadata" playsinline aria-label="A video from the birthday surprise"></video>
+                <button class="player-btn" type="button" aria-label="Play video: the birthday surprise"><svg class="ico" viewBox="0 0 24 24"><use href="#i-play"/></svg></button>
+                <span class="player-tag">Reel 08 · The surprise</span>
+              </div>
+            </div>
+            <span class="seal-badge seal-badge--gold" aria-hidden="true">two<br>months</span>
+          </div>
+          <div class="birthday-copy">
+            <span class="card-label">A very important operation</span>
+            <h3>Two months. <em>Two months.</em></h3>
+            <p>That’s how long I planned your birthday. All the thinking, hiding things and trying not to ruin the surprise. I hope you know I really wanted to make this one special for you.</p>
+            <p class="birthday-small">And then the day finally came. You deserve to be celebrated, always.</p>
+            <span class="hand-note">mission: make you smile</span>
+          </div>
+        </div>
       </div>
     </section>
 

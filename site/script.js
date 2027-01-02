@@ -409,6 +409,30 @@
 
   renderGallery(0);
 
+  const firstTripTrigger = $('#first-trip-trigger');
+  if (firstTripTrigger) {
+    const firstTripOrder = [
+      'IMG_1044.JPG',
+      'IMG_1362.JPG',
+      'IMG_1041.MP4',
+      'IMG_1047.MP4',
+      'IMG_1058.MP4',
+      'IMG_1057.MP4',
+      'IMG_1081.MP4',
+      'IMG_1090.MP4',
+      'IMG_1089.MP4',
+      'IMG_1130.MP4',
+      'IMG_1199.MP4',
+      'IMG_1228.HEIC',
+      'IMG_1232.MOV'
+    ];
+    const mediaByName = new Map(allMedia.map(item => [item.name, item]));
+    const firstTripItems = firstTripOrder.map(name => mediaByName.get(name)).filter(Boolean);
+    firstTripTrigger.addEventListener('click', () => {
+      if (firstTripItems.length) openLightbox(firstTripItems, 0);
+    });
+  }
+
   /* ----------------------------------------------------------------------
      The letter — envelope opens into a full, readable sheet
      ---------------------------------------------------------------------- */

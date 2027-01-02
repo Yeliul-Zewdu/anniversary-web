@@ -802,6 +802,13 @@ ul { margin: 0; padding: 0; list-style: none; }
     linear-gradient(180deg, #060c1c 0%, #091329 50%, #050a18 100%);
   border-top: 1px solid rgba(227, 194, 142, 0.08);
 }
+.chapter-bridge {
+  display: flex; flex-direction: column; align-items: center; gap: 5px;
+  padding: 24px 20px 28px; text-align: center;
+  background: linear-gradient(180deg, #091329, #060c1c);
+}
+.chapter-bridge span { color: var(--gold-light); font-size: 8px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+.chapter-bridge p { color: var(--cream); font: italic clamp(24px, 4vw, 38px)/1.1 var(--serif); }
 .meaning-grid { display: grid; grid-template-columns: 1fr; gap: clamp(20px, 2.2vw, 30px); align-items: start; }
 .grad-story {
   overflow: hidden; border-radius: 20px; border: 1px solid rgba(227, 194, 142, 0.26);
@@ -840,6 +847,44 @@ ul { margin: 0; padding: 0; list-style: none; }
 .birthday-day__copy .card-label { color: var(--rose); }
 .birthday-day__copy h3 { font-size: 29px; }
 .birthday-day__copy p { font-size: 13.5px; line-height: 1.8; color: var(--body); }
+
+/* Memory cards follow the scrapbook's taped photo and film-frame language. */
+.birthday-day {
+  border: 0; border-radius: 3px; padding: 12px 12px 0;
+  background: var(--paper); color: var(--ink-text);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.32);
+  transform: rotate(-1deg); transition: transform 0.35s var(--ease);
+}
+.birthday-day:hover { transform: rotate(0deg) translateY(-4px); }
+.birthday-day__media { background: #101629; }
+.birthday-day__media img { object-fit: contain; }
+.birthday-day__media::after { background: linear-gradient(180deg, transparent 55%, rgba(4, 8, 18, 0.46)); }
+.birthday-day__copy { padding: 22px 14px 25px; }
+.birthday-day__copy .card-label { color: var(--rose-deep); }
+.birthday-day__copy h3, .birthday-day__copy h3 em { color: var(--ink-text); }
+.birthday-day__copy p { color: var(--ink-soft); }
+.grad-story { border-radius: 3px; box-shadow: 0 28px 64px rgba(0, 0, 0, 0.4); }
+.grad-media { padding: 12px; background: #0b1020; }
+.grad-media .film-sprockets { height: 14px; }
+.grad-player { border-radius: 2px; }
+.grad-copy .card-label { color: var(--gold-light); }
+
+/* Birthday and graduation memories use compact editorial cards. */
+@media (min-width: 760px) {
+  .birthday-day { display: grid; grid-template-columns: minmax(240px, 0.72fr) minmax(0, 1fr); align-items: stretch; }
+  .birthday-day__media { min-height: 280px; aspect-ratio: auto; }
+  .birthday-day__media img { object-fit: contain; padding: 18px; }
+  .birthday-day__copy { align-self: center; padding: clamp(28px, 5vw, 64px); }
+  .grad-story { display: grid; grid-template-columns: minmax(260px, 0.78fr) minmax(0, 1fr); align-items: stretch; }
+  .grad-media { justify-content: center; }
+  .grad-player { aspect-ratio: 4 / 3; }
+  .grad-copy { align-self: center; padding: clamp(28px, 5vw, 64px); }
+}
+@media (max-width: 759px) {
+  .birthday-day__media { aspect-ratio: 16 / 10; }
+  .birthday-day__media img { object-fit: contain; padding: 12px; }
+  .grad-player { aspect-ratio: 16 / 10; }
+}
 
 .year-stats {
   --tilt: rotate(1.4deg);
@@ -1696,7 +1741,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .birthday-gallery .seal-badge { top: -16px; left: -10px; width: 94px; height: 94px; font-size: 20px; }
 
   /* Moments: story card + stacked side column */
-  .meaning-grid { grid-template-columns: minmax(0, 1.24fr) minmax(0, 0.76fr); gap: clamp(20px, 2.2vw, 30px); }
+  .meaning-grid { grid-template-columns: minmax(0, 1fr); gap: clamp(24px, 3vw, 40px); }
   .meaning-side { grid-template-columns: 1fr; align-items: normal; gap: clamp(18px, 2vw, 26px); }
   .year-stats { display: block; padding: 30px 26px 26px; }
   .year-stats dl { grid-template-columns: repeat(3, 1fr); gap: 0; }

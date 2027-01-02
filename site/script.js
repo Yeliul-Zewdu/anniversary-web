@@ -194,6 +194,11 @@
      Memory gallery, filters & load more
      ---------------------------------------------------------------------- */
   const allMedia = Array.isArray(window.MEDIA_ITEMS) ? window.MEDIA_ITEMS : [];
+  const galleryMedia = [...allMedia];
+  for (let i = galleryMedia.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [galleryMedia[i], galleryMedia[j]] = [galleryMedia[j], galleryMedia[i]];
+  }
   const gallery = $('#memory-gallery');
   const filterButtons = $$('.filter');
   const moreButton = $('#load-more');
@@ -217,7 +222,7 @@
 
   function renderGallery(animateFrom = 0) {
     if (!gallery) return;
-    currentFiltered = allMedia.filter(item => activeFilter === 'all' || item.kind === activeFilter);
+    currentFiltered = galleryMedia.filter(item => activeFilter === 'all' || item.kind === activeFilter);
     const shown = currentFiltered.slice(0, visibleCount);
     const fragment = document.createDocumentFragment();
 
